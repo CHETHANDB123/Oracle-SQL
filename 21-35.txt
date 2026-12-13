@@ -1,0 +1,113 @@
+21]
+SQL> SELECT FIRST_NAME,JOB_ID,SALARY
+  2  FROM EMPLOYEES
+  3  WHERE DEPARTMENT_ID=60 OR DEPARTMENT_ID=90 AND
+  4  SALARY BETWEEN 5000 AND 10000;
+
+22]
+SQL> SELECT * FROM EMPLOYEES
+  2  WHERE FIRST_NAME LIKE 'A%' AND
+  3  DEPARTMENT_ID NOT IN(20,50);
+
+23]
+SQL> SELECT *
+  2  FROM EMPLOYEES
+  3  WHERE HIRE_DATE BETWEEN '01-JAN-05' AND '31-DEC-07' AND
+  4  JOB_ID IN ('SA_REP','IT_PROG');
+
+24]
+SQL> SELECT *
+  2  FROM EMPLOYEES
+  3  WHERE (SALARY NOT BETWEEN 8000 AND 12000) AND
+  4  LAST_NAME LIKE '%e';
+
+25]
+SQL> SELECT *
+  2  FROM EMPLOYEES
+  3  WHERE DEPARTMENT_ID IN(30,50) AND
+  4  COMMISSION_PCT IS NOT NULL;
+
+26]
+SQL> SELECT *
+  2  FROM EMPLOYEES
+  3  WHERE MANAGER_ID IS NULL AND
+  4  DEPARTMENT_ID BETWEEN 80 AND 110;
+
+27]
+SQL> SELECT *
+  2  FROM EMPLOYEES
+  3  WHERE LAST_NAME LIKE '%s' AND
+  4  SALARY BETWEEN 4000 AND 8000 AND
+  5  DEPARTMENT_ID <> 90;
+
+28]
+SQL> SELECT *
+  2  FROM EMPLOYEES
+  3  WHERE JOB_ID LIKE 'SA%' AND
+  4  SALARY NOT BETWEEN 5000 AND 9000;
+
+29]
+SQL> SELECT *
+  2  FROM EMPLOYEES
+  3  WHERE JOB_ID IN('IT_PROG','ST_CLERK') AND
+  4  MANAGER_ID IS NULL;
+
+30]
+SQL> SELECT *
+  2  FROM EMPLOYEES
+  3  WHERE DEPARTMENT_ID IN(10,20) AND
+  4  FIRST_NAME LIKE '%a%' AND LAST_NAME LIKE '%a%';
+
+31]
+SQL> SELECT *
+  2  FROM EMPLOYEES
+  3  WHERE SALARY BETWEEN 7000 AND 12000 AND
+  4  COMMISSION_PCT IS NULL;
+
+32]
+SQL> SELECT *
+  2  FROM EMPLOYEES
+  3  WHERE JOB_ID NOT LIKE 'IT%' AND
+  4  SALARY BETWEEN 5000 AND 9000;
+
+33]
+SQL> SELECT *
+  2  FROM EMPLOYEES
+  3  WHERE LAST_NAME LIKE 'D%' AND
+  4  DEPARTMENT_ID NOT IN(60,70,90);
+
+34]
+
+SQL> SELECT *
+  2  FROM EMPLOYEES
+  3  WHERE HIRE_DATE BETWEEN TO_DATE('01-JAN-02','DD-MON-YY') AND 
+	TO_DATE('31-DEC-06','DD-MON-YY') AND
+  4  JOB_ID NOT IN('AD_VP','FI_ACCOUNT');
+
+35]
+SQL> SELECT *
+  2  FROM EMPLOYEES
+  3  WHERE COMMISSION_PCT IS NULL AND
+  4  SALARY NOT BETWEEN 6000 AND 10000;
+
+
+//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+
+
+Special Operators
+21. Display the employee names, job_id, and salary of employees who work in departments 60 or 90 and whose salary is between 5000 and 10000.
+22.  List the employees whose first name starts with ‘A’ and department_id is not in 20 or 50.
+23.  Display employees hired between ‘01-JAN-2005’ and ‘31-DEC-2007’ and whose job_id is either ‘SA_REP’ or ‘IT_PROG’.
+24.  Find employees whose salary is not between 8000 and 12000 and whose last name contains the letter ‘e’.
+25.  List employees who belong to departments 30 or 50 and whose commission_pct is not null.
+26.  Display employees who have no manager assigned and whose department_id is between 80 and 110.
+27.  Show employees whose last name ends with ‘s’ and whose salary is between 4000 and 8000 but not in department 90.
+28.  Display employees whose job_id starts with ‘SA’ and salary not between 5000 and 9000.
+29.  Find employees whose job_id is in (‘IT_PROG’, ‘ST_CLERK’) and manager_id is null.
+30.  List employees whose department_id is not in 10 or 20 and whose name contains the letter ‘a’.
+31.  Display employees whose salary is between 7000 and 12000 and who have no commission.
+32.  Find employees whose job_id is not like ‘IT%’ and whose salary is between 5000 and 9000.
+33.  List employees whose last name starts with ‘D’ and who don’t work in departments 60, 70, or 90.
+34.  Display employees hired between ‘01-JAN-2002’ and ‘31-DEC-2006’ and whose job_id is not in (‘AD_VP’, ‘FI_ACCOUNT’).
+35.  Find employees whose commission is null and whose salary is not between 6000 and 10000.
